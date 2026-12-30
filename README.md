@@ -1,4 +1,4 @@
-:::writing{variant="document" id="63821" title="README.md — Murilo Borges"}
+
 # Murilo Borges | Desenvolvedor
 
 <img align="right" width="130" src="https://github.com/murilosouza1-ccp.png" />
